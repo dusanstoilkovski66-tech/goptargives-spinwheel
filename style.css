@@ -1,0 +1,44 @@
+body {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background: #0d1117;
+  color: white;
+  margin-top: 50px;
+}
+
+.wheel-container {
+  position: relative;
+  display: inline-block;
+}
+
+.pointer {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 24px;
+  color: #e74c3c;
+}
+
+.spinwheel, #wheel {
+  width: 300px;
+  height: 300px;
+  border: 16px solid #f3f3f3;
+  border-top: 16px solid #3498db;
+  border-radius: 50%;
+}
+
+.join-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.join-button:hover {
+  background-color: #2980b9;
+}
